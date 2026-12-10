@@ -1,0 +1,7 @@
+To ensure no command conflicts please do the following.
+Open File Explore and navigate to your Saved Games\DCS\Scripts\Helios\Mods
+Delete Helios_F16C.lua
+Remove any previous profiles for the F-16 for DCS.
+
+
+From here you can delete this file and the folder it sits in.
